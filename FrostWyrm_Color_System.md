@@ -1,4 +1,4 @@
-# FrostWyrm Endeavors - Color System
+# FrostWyrm Archives - Color System
 
 **Status:** Working reference, 27 December 2026  
 **Scope:** Parent brand; project-specific palettes and game/player colors may be established separately.
@@ -6,8 +6,6 @@
 This document records the five selected core colors and the suggested functional and tonal extensions. The extensions are proposed working values, not a commitment to a final interface or brand standard.
 
 ## Visual example
-
-![FrostWyrm color system application and contrast reference](FrostWyrm_Color_System_Preview.png)
 
 The companion [PDF reference](FrostWyrm_Color_System.pdf) includes the full visual palette and example applications.
 
